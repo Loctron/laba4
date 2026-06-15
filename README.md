@@ -120,7 +120,7 @@
 
 ## Архитектура проекта
 
-
+```text
 project/
 │
 ├── database/
@@ -152,7 +152,7 @@ project/
 ├── main.py
 │
 └── rule_generator.py
-
+```
 
 ---
 
